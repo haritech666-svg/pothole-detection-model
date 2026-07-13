@@ -1,0 +1,2 @@
+.\pothole_env\Scripts\activate
+pip install onnx onnxruntime-gpu
